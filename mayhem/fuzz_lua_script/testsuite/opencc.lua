@@ -1,0 +1,6 @@
+local o = Opencc("s2t.json")
+local t = o:convert("abc")
+local l = o:convert_word("abc")
+local rd = ReverseDb("build/missing.reverse.bin")
+local r = rd:lookup("a")
+Memory(nil, nil)

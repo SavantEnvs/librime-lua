@@ -1,0 +1,24 @@
+key.repr=Control+a
+key.keycode=97
+key.modifier=4
+key.ctrl=true
+key.shift=false
+key2.repr=b
+key.eq=true
+key.lt=false
+seq.repr=abc
+seq.n=3
+cand.type=typ
+cand.start=1
+cand.end=4
+cand.text=text
+cand.comment=cmt
+cand.text2=changed
+seg.start=2
+seg.end=5
+seg.len=3
+regex.replace=hell0 w0rld
+regex.match=true
+regex.nomatch=false
+regex.search=key=value,key,value
+wrong.type=false

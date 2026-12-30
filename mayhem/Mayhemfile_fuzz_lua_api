@@ -1,0 +1,9 @@
+project: savantenvs/librime-lua
+target: fuzz_lua_api
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lua_api/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lua_api
+    libfuzzer: true
+    timeout: 10
